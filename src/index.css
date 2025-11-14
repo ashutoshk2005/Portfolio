@@ -1,0 +1,56 @@
+/* Minimal global styles to ensure import exists for Vite */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+body {
+  background: #f8fafc;
+  color: #111827;
+}
+
+.app-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+a i {
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+a:hover i {
+  transform: scale(1.2);
+  color: #0077b5; /* LinkedIn blue on hover */
+}
+/* Smooth hover animation for all icons */
+a i {
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+/* LinkedIn */
+a.linkedin:hover i {
+  color: #0077b5; /* LinkedIn blue */
+  transform: scale(1.2);
+}
+
+/* GitHub */
+a.github:hover i {
+  color: #000000; /* GitHub black */
+  transform: scale(1.2);
+}
+
+/* Instagram */
+a.instagram:hover i {
+  color: #E4405F; /* Instagram pink/red */
+  transform: scale(1.2);
+}
+
+/* Email */
+a.email:hover i {
+  color: #D44638; /* Gmail red */
+  transform: scale(1.2);
+}
+
